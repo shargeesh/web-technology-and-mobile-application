@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaLearn - Online Language Learning</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #4a6cf7;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #2f3fd4;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            padding: 40px 20px;
+            text-align: center;
+            background: white;
+        }
+        .hero h1 {
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 18px;
+            color: #555;
+        }
+        .courses {
+            padding: 40px 20px;
+        }
+        .courses h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .course-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .course-card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .course-card h3 {
+            margin-top: 0;
+        }
+        .course-card button {
+            background-color: #4a6cf7;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .course-card button:hover {
+            background-color: #354bdc;
+        }
+        .about, .contact {
+            padding: 40px 20px;
+            background-color: white;
+            margin-top: 20px;
+        }
+        .about h2, .contact h2 {
+            text-align: center;
+        }
+        footer {
+            background-color: #2f3fd4;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4a6cf7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #354bdc;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LinguaLearn</h1>
+    <p>Learn Languages Anytime, Anywhere</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Master a New Language Today</h1>
+    <p>Interactive lessons, expert instructors, and flexible learning.</p>
+</section>
+
+<section class="courses" id="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-container">
+        <div class="course-card">
+            <h3>English</h3>
+            <p>Improve your speaking, reading, and writing skills.</p>
+            <button>Start Learning</button>
+        </div>
+        <div class="course-card">
+            <h3>Spanish</h3>
+            <p>Learn Spanish for travel, work, and culture.</p>
+            <button>Start Learning</button>
+        </div>
+        <div class="course-card">
+            <h3>French</h3>
+            <p>Master French with interactive exercises.</p>
+            <button>Start Learning</button>
+        </div>
+        <div class="course-card">
+            <h3>German</h3>
+            <p>Build strong grammar and vocabulary.</p>
+            <button>Start Learning</button>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:700px; margin: 0 auto;">
+        LinguaLearn is an online platform dedicated to helping learners master new languages through simple lessons, quizzes, and real-life practice. Our goal is to make language learning easy and enjoyable for everyone.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 LinguaLearn. All rights reserved.</p>
+</footer>
+
+</body>
+<
